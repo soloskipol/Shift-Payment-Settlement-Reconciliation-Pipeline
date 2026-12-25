@@ -1,0 +1,3 @@
+tx_id,branch_code,tx_timestamp,channel,gross_amount,currency,reject_reason
+TX-BAD-1,BR-01,not-a-date,MOBILE_MONEY,-50,KES,parse_error:Invalid isoformat string: 'not-a-date'
+TX-BAD-2,BR-99,2026-12-10T08:00:00+00:00,CASH,abc,KES,unknown_branch

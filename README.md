@@ -37,7 +37,7 @@ Users can filter and cross-examine performance dynamically by:
 - Payment Channel
 - Anomaly Type
 
-## Key Insights & Recruiter Takeaways
+## Key Insights
 - **Protects working capital:** Separates true revenue from delayed or short settlements so teams can chase missing payouts faster.
 - **Catches silent margin leaks:** Surfaces fee-drift exceptions that blended daily averages often hide.
 - **Bridges analytics and engineering:** Demonstrates end-to-end ownership—from raw CSV validation and SQL modeling to stakeholder-ready DAX metrics.
